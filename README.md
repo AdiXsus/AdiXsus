@@ -1,17 +1,25 @@
-<div align="center">
-<h2> 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>!
-  
-</div>
-  
-<div align="center" width="50">
+### Hey there 👋
 
-[![Discord Presence](https://discord.dog/777)](https://discord.com/users/373730000609869835)
-  
-  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adixsus&layout=compact)
+I'm a developer who enjoys building things from scratch, tweaking mechanics, and making systems run as smoothly as possible.
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=adixsus&style=flat&color=lightgrey">
-</div>
+- 🔭 **Currently working on:** custom multiplayer racing & freeroam systems (FiveM)
+- 🛠️ **Main focus:** gameplay logic, optimization, custom events & minigames
+- 🎮 **Off the clock:** grinding ARPGs, weird duo lanes, and lifting heavy things
+- 💬 **Ask me about:** Lua, server architecture, or breaking down why something lags
 
-![github-contribution-grid-snake](https://user-images.githubusercontent.com/58894271/188497777-17fa3ab8-0415-4af2-b3ab-5f97a91d2b57.svg)
+---
+
+### Tech Stack
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+*(Podmień lub dopisz swoje języki/frameworki)*
+
+---
+
+### Find me here
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](LINK_DO_DISCORDA)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:TWOJ@EMAIL.COM)
