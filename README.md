@@ -21,8 +21,6 @@
 
 <br/>
 
-<sub>⚠️ Warning: code may contain traces of spaghetti and 3 AM decisions.</sub>
-
 <br/><br/>
 
 <!-- Cienka linia oddzielająca -->
@@ -34,7 +32,5 @@
 <img src="https://user-images.githubusercontent.com/58894271/188497777-17fa3ab8-0415-4af2-b3ab-5f97a91d2b57.svg" width="90%" alt="github-contribution-grid-snake" />
 
 <br/>
-
-<sub>↑ That snake is more productive than me on Mondays.</sub>
 
 </div>
