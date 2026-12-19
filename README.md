@@ -1,43 +1,32 @@
 <div align="center">
 
-<!-- Falujący baner SVG na górze (Capsule Render) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5865F2,100:7aa2f7&height=180&section=header&text=adixsus&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hello%20there,%20fellow%20%3Cdevelopers/%3E!&descAlignY=58&descSize=18" width="100%" />
+<!-- Minimalistyczny nagłówek w stylu terminala -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=adixsus&fontSize=64&fontAlignY=60&animation=fadeIn&fontColor=e6edf3" width="100%" alt="adixsus" />
 
-<!-- Animowany tekst pod banerem -->
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=480&lines=Building+cool+stuff...;Lua+%E2%80%A2+JS+%E2%80%A2+Web+%E2%80%A2+Games;Always+optimizing." alt="Typing SVG" />
+<!-- Animowany tekst (kolor zieleni commitów GitHuba) -->
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=39D353&center=true&vCenter=true&width=440&lines=%3E_building+systems+%26+games;%3E_lua+%7C+js+%7C+web+%7C+optimization;%3E_less+talk%2C+more+commits." alt="Typing SVG" />
 
 <br/>
 
-<!-- Licznik wyświetleń -->
-<img src="https://komarev.com/ghpvc/?username=adixsus&style=for-the-badge&color=1a1b27&labelColor=5865F2" alt="Profile Views" />
-
-<br/><br/>
-
-<!-- Zmniejszony Discord (możesz zmienić width np. na 320 lub 360) -->
+<!-- Małe, dyskretne przyciski obok siebie (bez wielkich kart) -->
 <a href="https://discord.com/users/373730000609869835">
-  <img src="https://lanyard.cnrad.dev/api/373730000609869835?theme=dark&bg=0d1117&borderRadius=12px&hideActivity=whenNotUsed" width="400" alt="Discord Presence" />
+  <img src="https://img.shields.io/badge/Discord-adixsus-0d1117?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" />
 </a>
+<img src="https://komarev.com/ghpvc/?username=adixsus&label=views&color=0d1117&style=flat-square" alt="Views" />
 
 <br/><br/>
 
-<!-- Nowoczesne ikonki skilli (zamiast nudnych prostokątów) -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=lua,js,ts,html,css,nodejs,git,vscode&theme=dark" alt="Tech Stack" />
-</a>
+<!-- Ciemne ikonki stacku -->
+<img src="https://skillicons.dev/icons?i=lua,js,ts,html,css,nodejs,git,vscode&theme=dark" alt="Tech Stack" />
 
 <br/><br/>
 
-<!-- Trofea GitHuba -->
-<a href="https://github.com/adixsus">
-  <img src="https://github-profile-trophy.vercel.app/?username=adixsus&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="95%" alt="GitHub Trophies" />
-</a>
+<!-- Cienka linia oddzielająca -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="80%" alt="divider" />
 
 <br/><br/>
 
 <!-- Twój wąż -->
-<img src="https://user-images.githubusercontent.com/58894271/188497777-17fa3ab8-0415-4af2-b3ab-5f97a91d2b57.svg" width="95%" alt="github-contribution-grid-snake" />
-
-<!-- Dolny falujący pasek (domyka całość) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5865F2,100:7aa2f7&height=100&section=footer" width="100%" />
+<img src="https://user-images.githubusercontent.com/58894271/188497777-17fa3ab8-0415-4af2-b3ab-5f97a91d2b57.svg" width="90%" alt="github-contribution-grid-snake" />
 
 </div>
