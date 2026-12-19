@@ -30,15 +30,11 @@
 
 <br/><br/>
 
-<!-- Pac-Man z Twoich commitów (automatycznie dopasowuje się do motywu GitHuba) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adixsus/adixsus/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adixsus/adixsus/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/adixsus/adixsus/output/pacman-contribution-graph-dark.svg" width="90%">
-</picture>
+<!-- Twój wąż -->
+<img src="https://user-images.githubusercontent.com/58894271/188497777-17fa3ab8-0415-4af2-b3ab-5f97a91d2b57.svg" width="90%" alt="github-contribution-grid-snake" />
 
 <br/>
 
-<sub>↑ That Pac-Man is more productive than me on Mondays.</sub>
+<sub>↑ That snake is more productive than me on Mondays.</sub>
 
 </div>
