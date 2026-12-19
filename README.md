@@ -15,7 +15,7 @@
 
 <!-- Zmniejszony Discord (możesz zmienić width np. na 320 lub 360) -->
 <a href="https://discord.com/users/373730000609869835">
-  <img src="https://discord.dog/777.png" width="340" alt="Discord Presence" />
+  <img src="https://lanyard.cnrad.dev/api/373730000609869835?theme=dark&bg=0d1117&borderRadius=12px&hideActivity=whenNotUsed" width="400" alt="Discord Presence" />
 </a>
 
 <br/><br/>
